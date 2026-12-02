@@ -1,0 +1,16 @@
+id,name,category,price,quantity,rating,date,city,note
+1001,Apple,Electronics,1999.00,12,4.5,2024-01-05,Beijing,
+1002,Banana,Grocery,3.50,200,4.2,2024-01-05,Shanghai,ripe
+1003,Chair,Furniture,299.90,8,4.0,2024-01-07,Guangzhou,
+1004,Notebook,Stationery,12.80,50,NA,2024-01-08,Shenzhen,
+1005,Desk Lamp,Home,89.00,15,3.8,2024-01-09,Hangzhou,damaged package
+1006,Headphone,Electronics,899.00,30,4.7,2024-01-10,N/A,warranty 2 years
+1007,Milk,Grocery,9.90,80,4.1,2024-01-11,Chengdu,out of stock
+1008,Backpack,Outdoor,259.00,22,4.4,2024-01-12,Beijing,
+1009,Coffee Beans,Grocery,68.00,45,4.6,2024-01-13,Shanghai,N/A
+1010,Bicycle,Outdoor,1299.00,6,3.9,2024-01-14,Guangzhou,needs assembly
+1011,Mouse Pad,Electronics,29.90,100,4.3,2024-01-15,Shenzhen,
+1012,Plant Pot,Home,45.00,35,,2024-01-16,Hangzhou,
+1013,Water Bottle,Outdoor,59.00,60,4.0,2024-01-17,Chengdu,leak-proof
+1014,Textbook,Stationery,45.50,40,3.5,2024-01-18,Beijing,second-hand
+1015,Speaker,Electronics,599.00,18,4.8,2024-01-19,Shanghai,
