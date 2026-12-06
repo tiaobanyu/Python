@@ -5,6 +5,9 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 
 url = "https://themoviesdb.org/en/movies/?sort=vote_average.desc&show_me=everything&year=&vote_min="
+url2 = 'https://themoviesdb.org/en/movies/?sort=vote_average.desc&page=2'
+url3 = 'https://themoviesdb.org/en/movies/?sort=vote_average.desc&page=3'
+url4 = 'https://themoviesdb.org/en/movies/?sort=vote_average.desc&page=4'
 
 
 def catch_movie(url_movie, row):
@@ -38,7 +41,7 @@ def catch_movie(url_movie, row):
 
 
 response = requests.get(
-    url,
+    url4,
     timeout=(30, 60),
     headers={"User-Agent": "Mozilla/5.0"}
 )
@@ -56,7 +59,7 @@ for movie in movies:
     if not name_tag or not link_tag:
         continue
 
-    movie_url = urljoin(url, link_tag["href"])
+    movie_url = urljoin(url4, link_tag["href"])
     row = [name_tag.get_text(strip=True), movie_url]
     data.append(row)
 
@@ -79,5 +82,5 @@ ws.append(["电影名称", "链接", "上映时间", "类型", "语言", "评分
 for item in data:
     ws.append(item)
 
-wb.save("movies.xlsx")
+wb.save("movies4.xlsx")
 print(f"处理完成，保存了 {len(data)} 条数据")
